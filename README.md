@@ -12,6 +12,6 @@ i am a first year PhD student based in London. i will be needlessly hand-wavy ab
 
 # what do i like to do ?
 
-i love reading/cycling/baking/going to the theatre/running (slowly). to be honest hobbies have fallen by the way side but i am going to try to aggressively reclaim my life from the unrelenting tidal wave of my PhD. 
+i love reading/cycling/baking/going to the theatre/running (slowly). to be honest of late hobbies have fallen by the way side but i am going to try to aggressively reclaim my life from the unrelenting tidal wave of my PhD. 
 
 
